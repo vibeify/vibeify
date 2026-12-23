@@ -4,9 +4,9 @@
 
 ### 🎓 BCA Student · Building music streaming experiences for the web 🎧
 
-[![VIBEIFY](https://img.shields.io/badge/🎵_VIBEIFY-Live-3454A1?style=for-the-badge)](https://rishabh951932.github.io/vibeify-music/)
-[![Wavely](https://img.shields.io/badge/🌊_Wavely-Live-171817?style=for-the-badge)](https://rishabh951932.github.io/krishna-music/)
-[![GitHub](https://img.shields.io/badge/GitHub-rishabh951932-181717?style=for-the-badge&logo=github)](https://github.com/rishabh951932)
+[![VIBEIFY](https://img.shields.io/badge/🎵_VIBEIFY-Live-3454A1?style=for-the-badge)](https://vibeify.github.io/)
+[![Wavely](https://img.shields.io/badge/🌊_Wavely-Live-171817?style=for-the-badge)](https://vibeify.github.io/krishna-music/)
+[![GitHub](https://img.shields.io/badge/GitHub-vibeify-181717?style=for-the-badge&logo=github)](https://github.com/vibeify)
 
 </div>
 
@@ -14,11 +14,11 @@
 
 ## 🚀 Featured Projects
 
-### 🎵 [VIBEIFY — Feel The Music](https://rishabh951932.github.io/vibeify-music/)
+### 🎵 [VIBEIFY — Feel The Music](https://vibeify.github.io/)
 Premium full-featured music streaming platform — real JioSaavn search & 320kbps streaming, synced lyrics, radio, playlists, queue, full-screen player, Google login with library sync, and PWA install.
 `React` `TypeScript` `Vite` `Tailwind CSS` `Zustand` `Framer Motion` `Firebase`
 
-### 🌊 [Wavely — Feel Every Beat](https://rishabh951932.github.io/krishna-music/)
+### 🌊 [Wavely — Feel Every Beat](https://vibeify.github.io/krishna-music/)
 Fast, mobile-first music streaming web app with Daily Mix, mood playlists, liked songs, queue, shuffle/repeat and a full-stack Node backend.
 `JavaScript` `Node.js` `REST API` `PWA`
 
@@ -47,11 +47,11 @@ JioSaavn-compatible API on Cloudflare Workers — search + 320kbps stream endpoi
 
 <div align="center">
 
-![Krishna's GitHub stats](https://github-readme-stats.vercel.app/api?username=rishabh951932&show_icons=true&theme=tokyonight&hide_border=true&bg_color=171817&title_color=F2F0E9&icon_color=3454A1&text_color=A7A8A3)
+![Krishna's GitHub stats](https://github-readme-stats.vercel.app/api?username=vibeify&show_icons=true&theme=tokyonight&hide_border=true&bg_color=171817&title_color=F2F0E9&icon_color=3454A1&text_color=A7A8A3)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh951932&layout=compact&theme=tokyonight&hide_border=true&bg_color=171817&title_color=F2F0E9&text_color=A7A8A3)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vibeify&layout=compact&theme=tokyonight&hide_border=true&bg_color=171817&title_color=F2F0E9&text_color=A7A8A3)
 
-![GitHub streak](https://streak-stats.demolab.com?user=rishabh951932&theme=tokyonight&hide_border=true&background=171817&ring=3454A1&fire=3454A1&currStreakLabel=F2F0E9)
+![GitHub streak](https://streak-stats.demolab.com?user=vibeify&theme=tokyonight&hide_border=true&background=171817&ring=3454A1&fire=3454A1&currStreakLabel=F2F0E9)
 
 </div>
 
